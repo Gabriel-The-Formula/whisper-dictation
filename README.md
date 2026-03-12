@@ -48,7 +48,7 @@ Si tu n'as jamais installé Homebrew, colle cette commande et appuie sur Entrée
 **Copie-colle cette unique commande dans le Terminal et appuie sur Entrée :**
 
 ```
-curl -fsSL https://raw.githubusercontent.com/gabrielburguiere/whisper-dictation/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Gabriel-The-Formula/whisper-dictation/main/install.sh | bash
 ```
 
 > ☕ L'installation prend ~5-10 minutes. Le script fait tout automatiquement :
@@ -169,6 +169,6 @@ Tout tourne **à 100% sur ton Mac**. Aucune API, aucun serveur, aucune donnée e
 
 ---
 
-*Créé par Gabriel Burguiere — [TimeAI](https://timeai.fr)*
+*Créé par Gabriel Burguiere — [The-formula](https://the-formula.io)*
 
 *Tu veux automatiser d'autres process dans ton business ? Envoie-moi un DM sur [LinkedIn](https://linkedin.com/in/gabrielburguiere).*
